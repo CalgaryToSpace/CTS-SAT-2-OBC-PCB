@@ -292,16 +292,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 93.98) (xy 265.43 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0df5d6c3-38ae-428e-9a41-a19139f8e93c")
-	)
-	(wire
-		(pts
 			(xy 46.99 171.45) (xy 46.99 124.46)
 		)
 		(stroke
@@ -442,16 +432,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 96.52) (xy 265.43 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45a832cf-4dde-4c0b-8d33-6b7df250e976")
-	)
-	(wire
-		(pts
 			(xy 66.04 171.45) (xy 46.99 171.45)
 		)
 		(stroke
@@ -469,6 +449,16 @@
 			(type default)
 		)
 		(uuid "46f89b1e-e439-44f1-9618-dff1bbd0e60f")
+	)
+	(wire
+		(pts
+			(xy 203.2 93.98) (xy 265.43 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4954f92f-c720-4c8b-ade7-2b1d994006b4")
 	)
 	(wire
 		(pts
@@ -979,6 +969,16 @@
 			(type default)
 		)
 		(uuid "e45032d3-528e-4456-a80f-d946e0812865")
+	)
+	(wire
+		(pts
+			(xy 203.2 96.52) (xy 265.43 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e64ea2d3-05a9-4ce8-a76a-862f12d054ca")
 	)
 	(wire
 		(pts
@@ -2414,16 +2414,6 @@
 				(justify left)
 			)
 		)
-		(pin "ADCS_FSS_2" output
-			(at 265.43 96.52 180)
-			(uuid "eb24e12c-2792-49fa-a15c-ce03e0768c27")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "ADCS_CSS_3" output
 			(at 265.43 83.82 180)
 			(uuid "0067b0de-0c78-4ea0-b2ee-db4d7c0e24c5")
@@ -2474,16 +2464,6 @@
 				(justify left)
 			)
 		)
-		(pin "ADCS_FSS_1" output
-			(at 265.43 93.98 180)
-			(uuid "7f04d0e5-9450-4965-acf3-83ede08c9f83")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "I2C2_SDA" input
 			(at 265.43 71.12 180)
 			(uuid "5f4131e2-ca39-40ef-9ab7-a184576aeab2")
@@ -2497,6 +2477,26 @@
 		(pin "I2C2_SCL" input
 			(at 265.43 73.66 180)
 			(uuid "a7d1d1d8-21bd-475c-a84c-aeaad76e114b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C3_SCL" bidirectional
+			(at 265.43 96.52 180)
+			(uuid "c1caac7f-a700-441b-af80-edf92e18a590")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C3_SDA" bidirectional
+			(at 265.43 93.98 180)
+			(uuid "fffcf9f9-6d03-4152-9255-7aedd1edd51c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3230,16 +3230,6 @@
 				(justify right)
 			)
 		)
-		(pin "ADCS_FSS_1" input
-			(at 203.2 93.98 0)
-			(uuid "352d2065-eda6-4c52-9555-2c13960e8587")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "ADCS_CSS_3" input
 			(at 203.2 83.82 0)
 			(uuid "0fa3d947-e286-4fc0-81a1-9c5a5f494224")
@@ -3250,9 +3240,19 @@
 				(justify right)
 			)
 		)
-		(pin "ADCS_FSS_2" input
+		(pin "I2C3_SCL" bidirectional
 			(at 203.2 96.52 0)
-			(uuid "fdbf5deb-d23b-4141-b0d1-51ff77462ec6")
+			(uuid "75911140-1ad6-405b-b8a7-5a3fcdd6332d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C3_SDA" bidirectional
+			(at 203.2 93.98 0)
+			(uuid "318e2ce3-5cd2-4a0c-9099-3a4e45146487")
 			(effects
 				(font
 					(size 1.27 1.27)

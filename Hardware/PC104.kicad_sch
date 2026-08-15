@@ -8577,6 +8577,16 @@
 		)
 		(uuid "bd7c414f-87eb-4af9-af15-aaf9fd01566b")
 	)
+	(label "ADCS I2C Pins"
+		(at 38.1 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf1e57c5-156a-4b23-a9a5-063b045169f3")
+	)
 	(label "3V3_IN"
 		(at 92.71 167.64 0)
 		(effects
@@ -8598,8 +8608,8 @@
 		)
 		(uuid "02b7382f-210f-4d2b-a384-5230ae4c67c5")
 	)
-	(hierarchical_label "ADCS_FSS_2"
-		(shape output)
+	(hierarchical_label "I2C3_SCL"
+		(shape bidirectional)
 		(at 266.7 205.74 180)
 		(effects
 			(font
@@ -9049,8 +9059,8 @@
 		)
 		(uuid "ee93e832-c7a6-4679-9b1d-fbc276a8dd66")
 	)
-	(hierarchical_label "ADCS_FSS_1"
-		(shape output)
+	(hierarchical_label "I2C3_SDA"
+		(shape bidirectional)
 		(at 266.7 203.2 180)
 		(effects
 			(font

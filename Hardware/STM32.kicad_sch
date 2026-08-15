@@ -5166,6 +5166,17 @@
 		)
 		(uuid "1b3a269d-8f87-4262-984a-8b093b858053")
 	)
+	(text "I2C3 is also used for the in-\nhouse ADCS Fine Sun Sensors"
+		(exclude_from_sim no)
+		(at 143.51 153.924 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c0b34cf-2c53-44ab-aeb0-1ae24a49b7d9")
+	)
 	(text "25MHz Clock"
 		(exclude_from_sim no)
 		(at 330.2 76.454 0)
@@ -5356,6 +5367,12 @@
 		(uuid "44781bab-7f42-43c7-9f74-772cba8a656d")
 	)
 	(junction
+		(at 158.75 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "458e4237-f7e1-4ed0-aeff-8158be006a2f")
+	)
+	(junction
 		(at 227.33 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5402,6 +5419,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "61a6be3b-855e-4ca8-8f93-5784757b8451")
+	)
+	(junction
+		(at 158.75 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "620188ba-0690-44f1-a203-7fbc7e005ec3")
 	)
 	(junction
 		(at 229.87 59.69)
@@ -5722,6 +5745,10 @@
 		(uuid "11b7ad7e-7ea5-4c70-9a0e-1ca3db1a5792")
 	)
 	(no_connect
+		(at 186.69 78.74)
+		(uuid "140887c0-ec5f-4e52-a92a-4f2d8a3275c7")
+	)
+	(no_connect
 		(at 247.65 195.58)
 		(uuid "1757de06-36f6-4abe-97eb-04b06aeb857b")
 	)
@@ -5792,6 +5819,10 @@
 	(no_connect
 		(at 247.65 101.6)
 		(uuid "5086c839-e0a4-4db6-80db-45227ac5b3bf")
+	)
+	(no_connect
+		(at 186.69 81.28)
+		(uuid "54bdba5d-f7a3-46fa-b094-ebdfd132b67c")
 	)
 	(no_connect
 		(at 83.82 165.1)
@@ -5959,16 +5990,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 78.74) (xy 186.69 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02fa8d01-c0d7-4a1d-8ab9-b8cfb6a631f3")
-	)
-	(wire
-		(pts
 			(xy 290.83 50.8) (xy 279.4 50.8)
 		)
 		(stroke
@@ -6056,6 +6077,16 @@
 			(type default)
 		)
 		(uuid "08353717-1434-42af-a258-f5b564eb59ef")
+	)
+	(wire
+		(pts
+			(xy 158.75 165.1) (xy 158.75 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09446f70-7e7b-40da-bb44-ef0caaa13413")
 	)
 	(wire
 		(pts
@@ -6319,6 +6350,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 162.56) (xy 186.69 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18f6a807-bcf1-414d-8ab1-df771fb769ef")
+	)
+	(wire
+		(pts
 			(xy 181.61 208.28) (xy 186.69 208.28)
 		)
 		(stroke
@@ -6436,6 +6477,16 @@
 			(type default)
 		)
 		(uuid "20429f8d-81dd-4ea0-91f6-f064e56986fb")
+	)
+	(wire
+		(pts
+			(xy 157.48 157.48) (xy 158.75 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20644e96-ca3b-4869-975a-58b4767eb208")
 	)
 	(wire
 		(pts
@@ -6646,6 +6697,16 @@
 			(type default)
 		)
 		(uuid "338a7969-95bf-4770-8069-11b58a370ba8")
+	)
+	(wire
+		(pts
+			(xy 158.75 160.02) (xy 186.69 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33b5e26a-d969-4fa0-be6b-d6c9ff8ceb92")
 	)
 	(wire
 		(pts
@@ -7229,6 +7290,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 165.1) (xy 158.75 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fe2d20c-06e9-427a-a56c-77cf648f1fef")
+	)
+	(wire
+		(pts
 			(xy 299.72 190.5) (xy 299.72 196.85)
 		)
 		(stroke
@@ -7236,6 +7307,16 @@
 			(type default)
 		)
 		(uuid "72c72d5c-7818-4eb6-aaa5-b948c08bdd70")
+	)
+	(wire
+		(pts
+			(xy 158.75 157.48) (xy 158.75 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "736a65f6-ad1f-4266-8131-aaf7a7a710cd")
 	)
 	(wire
 		(pts
@@ -7719,7 +7800,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 160.02) (xy 186.69 160.02)
+			(xy 132.08 160.02) (xy 158.75 160.02)
 		)
 		(stroke
 			(width 0)
@@ -8589,16 +8670,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 81.28) (xy 186.69 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e82c96fe-4120-40ed-8795-8c34c8a6866c")
-	)
-	(wire
-		(pts
 			(xy 201.93 59.69) (xy 201.93 63.5)
 		)
 		(stroke
@@ -8829,7 +8900,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 162.56) (xy 186.69 162.56)
+			(xy 139.7 162.56) (xy 158.75 162.56)
 		)
 		(stroke
 			(width 0)
@@ -8876,16 +8947,6 @@
 			(justify right bottom)
 		)
 		(uuid "48f2c058-f2d1-4741-901e-de34d25513bb")
-	)
-	(label "ADC1_IN8"
-		(at 176.53 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "627770e1-029d-4239-820a-4e9817f6a9e8")
 	)
 	(label "I2C2_SDA"
 		(at 250.19 139.7 0)
@@ -9016,16 +9077,6 @@
 			(justify left bottom)
 		)
 		(uuid "dc0a0deb-465e-472a-8367-8a3a293b781a")
-	)
-	(label "ADC1_IN7"
-		(at 176.53 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f4d3274b-5ef6-46b7-89d1-f4bc64069b38")
 	)
 	(label "I2C2_SCL"
 		(at 250.19 142.24 0)
@@ -9454,17 +9505,6 @@
 		)
 		(uuid "78bcc709-84a2-40a9-9284-16961be51ba9")
 	)
-	(hierarchical_label "ADCS_FSS_2"
-		(shape input)
-		(at 171.45 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "84fdace3-6099-4e85-8501-7031bf79159d")
-	)
 	(hierarchical_label "STM32_SWO"
 		(shape bidirectional)
 		(at 179.07 124.46 180)
@@ -9497,17 +9537,6 @@
 			(justify right)
 		)
 		(uuid "8c736370-15fc-412b-9834-7676c9e64908")
-	)
-	(hierarchical_label "ADCS_FSS_1"
-		(shape input)
-		(at 171.45 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8f80fea0-bf09-4e2e-8bd1-21938e3598b6")
 	)
 	(hierarchical_label "SPI2_MOSI"
 		(shape bidirectional)
@@ -9575,6 +9604,17 @@
 		)
 		(uuid "af18f7d0-ede1-4612-a5e5-e26ac355c300")
 	)
+	(hierarchical_label "I2C3_SCL"
+		(shape bidirectional)
+		(at 157.48 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b23cbea0-6c90-422c-b664-27fa6f043dda")
+	)
 	(hierarchical_label "MOSI_USART2_TX"
 		(shape output)
 		(at 167.64 215.9 180)
@@ -9607,6 +9647,17 @@
 			(justify right)
 		)
 		(uuid "be8db430-ec01-44c4-a0c8-7b17ed393267")
+	)
+	(hierarchical_label "I2C3_SDA"
+		(shape bidirectional)
+		(at 157.48 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dc390fee-d3cb-466e-9923-30b151b7cfc1")
 	)
 	(hierarchical_label "STM32_NRST"
 		(shape input)
