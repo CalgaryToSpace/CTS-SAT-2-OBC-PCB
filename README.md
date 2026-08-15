@@ -12,4 +12,4 @@ This OBC is host to an STM32 and several flash chips, and interfaces with all ot
 ## Contributors
 
 * Nadeem M ([DeemDeem52](https://github.com/DeemDeem52))
-* Others
+* France R ([franceravas](https://github.com/franceravas))
