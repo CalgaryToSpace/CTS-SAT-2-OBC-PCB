@@ -5232,6 +5232,17 @@
 		)
 		(uuid "a67c0908-1369-4e39-9972-75b5c17ba4bd")
 	)
+	(text "Clock contains\n15pF load cap\ninternally"
+		(exclude_from_sim no)
+		(at 315.214 94.742 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5b49f94-3af8-4132-8403-0b3191d1d2d3")
+	)
 	(text "Pd = 44mW"
 		(exclude_from_sim no)
 		(at 302.26 189.23 0)
@@ -5281,12 +5292,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04b1e8dc-f549-4238-9b18-4968c2423338")
-	)
-	(junction
-		(at 321.31 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08830b89-4fe0-4780-9419-2a1f2b4a6fe0")
 	)
 	(junction
 		(at 302.26 50.8)
@@ -5449,12 +5454,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71e3fbc2-dc6f-473c-a822-24e61c3e9267")
-	)
-	(junction
-		(at 326.39 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76eae02b-8605-4c8a-8f1d-d0231be3ec8f")
 	)
 	(junction
 		(at 106.68 195.58)
@@ -6880,16 +6879,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 96.52) (xy 326.39 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "449cec9a-df12-4d2c-8a36-c559f76ab122")
-	)
-	(wire
-		(pts
 			(xy 144.78 187.96) (xy 143.51 187.96)
 		)
 		(stroke
@@ -7340,16 +7329,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 93.98) (xy 321.31 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74ec8d7f-a314-43f2-b3e8-dbfcfb251428")
-	)
-	(wire
-		(pts
 			(xy 110.49 193.04) (xy 106.68 193.04)
 		)
 		(stroke
@@ -7500,7 +7479,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 86.36) (xy 321.31 86.36)
+			(xy 247.65 86.36) (xy 326.39 86.36)
 		)
 		(stroke
 			(width 0)
@@ -8197,16 +8176,6 @@
 			(type default)
 		)
 		(uuid "c47b36fd-a3c4-490f-8463-4693aa33dcd1")
-	)
-	(wire
-		(pts
-			(xy 247.65 86.36) (xy 321.31 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4bb1697-09dc-4f27-b0e0-a2d003ea3cea")
 	)
 	(wire
 		(pts
@@ -10771,77 +10740,6 @@
 			(project "CTS-SAT-2-OBC-PCB"
 				(path "/58243925-df8d-4fc1-899e-fce866d1d25a/c7b2a9f5-c39c-4892-aa33-31b3626fafef"
 					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 321.31 90.17 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "49e98690-1ee1-4390-8998-2cae28dda57e")
-		(property "Reference" "C29"
-			(at 317.5 88.8999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "15p"
-			(at 317.5 91.4399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 320.3448 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 321.31 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 321.31 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3835f15d-a1ee-43f9-8b6f-d86f33b5736a")
-		)
-		(pin "1"
-			(uuid "b2ee4bd5-dfa2-47c9-92a2-d770374cbfb3")
-		)
-		(instances
-			(project "CTS-SAT-2-OBC-PCB"
-				(path "/58243925-df8d-4fc1-899e-fce866d1d25a/c7b2a9f5-c39c-4892-aa33-31b3626fafef"
-					(reference "C29")
 					(unit 1)
 				)
 			)
